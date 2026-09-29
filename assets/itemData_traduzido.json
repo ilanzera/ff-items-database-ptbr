@@ -238487,6 +238487,20 @@
         "tag": "OB54"
     },
     {
+        "itemID": 203054040,
+        "name": "Diva Urbana (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 203054041,
+        "name": "Estilo Urbano (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
         "itemID": 204054000,
         "name": "Campeão Eletrizante (Pernas)",
         "description": "",
@@ -238720,6 +238734,20 @@
     {
         "itemID": 204054036,
         "name": "Encanadora (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 204054037,
+        "name": "Diva Urbana (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 204054038,
+        "name": "Estilo Urbano (Pernas)",
         "description": "",
         "itemType": "ROUPA",
         "tag": "OB54"
@@ -238972,6 +239000,20 @@
     {
         "itemID": 205054035,
         "name": "Bota (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 205054036,
+        "name": "Diva Urbana (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 205054037,
+        "name": "Estilo Urbano (Calçado)",
         "description": "",
         "itemType": "ROUPA",
         "tag": "OB54"
@@ -239308,6 +239350,27 @@
     {
         "itemID": 211054047,
         "name": "Máscara - Rin (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 211054050,
+        "name": "Diva Urbana (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 211054051,
+        "name": "Estilo Urbano (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 211054052,
+        "name": "Estilo Urbano (Cabeça)",
         "description": "",
         "itemType": "ROUPA",
         "tag": "OB54"
@@ -240440,6 +240503,27 @@
         "tag": "OB54"
     },
     {
+        "itemID": 710054049,
+        "name": "Pacote de Voz Tenxi",
+        "description": "Pacote de Voz Tenxi",
+        "itemType": "PACOTE",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 710054050,
+        "name": "Conjunto Diva Urbana",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB54"
+    },
+    {
+        "itemID": 710054051,
+        "name": "Conjunto Estilo Urbano",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB54"
+    },
+    {
         "itemID": 801054001,
         "name": "Fragmento Laranja",
         "description": "",
@@ -240896,6 +240980,14 @@
         "collectionType": "BANNER"
     },
     {
+        "itemID": 901054016,
+        "name": "Banner Viagem de Verão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "BANNER"
+    },
+    {
         "itemID": 902054001,
         "name": "Avatar do 9º Aniversário",
         "description": "",
@@ -241026,6 +241118,30 @@
     {
         "itemID": 902054017,
         "name": "Avatar Criador Elite",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902054018,
+        "name": "Avatar das Areias",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902054019,
+        "name": "Avatar das Ondas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902054020,
+        "name": "Avatar dos Mares",
         "description": "",
         "itemType": "COLEÇÃO",
         "tag": "OB54",
@@ -242289,7 +242405,7 @@
     },
     {
         "itemID": 913054007,
-        "name": "",
+        "name": "Cari yang Baru",
         "description": "",
         "itemType": "COLEÇÃO",
         "tag": "OB54",
@@ -242514,6 +242630,38 @@
     {
         "itemID": 921054032,
         "name": "Eles vão lutar!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921054034,
+        "name": "[Tenxi] Me ajuda!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921054035,
+        "name": "[Tenxi] Por que é tão fácil?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921054036,
+        "name": "[Tenxi] Avisa primeiro, amigão!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921054037,
+        "name": "[Tenxi] Vai vai vai!",
         "description": "",
         "itemType": "COLEÇÃO",
         "tag": "OB54",
@@ -243786,6 +243934,14 @@
         "collectionType": "EMOTE"
     },
     {
+        "itemID": 909854002,
+        "name": "Cartão Vermelho",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB54",
+        "collectionType": "EMOTE"
+    },
+    {
         "itemID": 921053020,
         "name": "Tão deixando a gente sonhar!",
         "description": "",
@@ -243896,5 +244052,5017 @@
         "itemType": "COLEÇÃO",
         "tag": "OB53",
         "collectionType": "VOZ"
+    },
+    {
+        "itemID": 102000036,
+        "name": "Kenta",
+        "description": "Kenta é um samurai treinado dos Yagami e atua como guarda-costas pessoal de Hayato.",
+        "itemType": "PERSONAGEM",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055001,
+        "name": "Pacote Escolha Maravilha 1",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055002,
+        "name": "Pacote Escolha Maravilha 2",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055003,
+        "name": "Pacote Escolha Maravilha 3",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055004,
+        "name": "Pacote Meio de Outono",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055005,
+        "name": "Mala",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055006,
+        "name": "1111 Pacote Escolha 1",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055007,
+        "name": "1111 Pacote Escolha 2",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055008,
+        "name": "Pacote Escolha Campus 1",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055009,
+        "name": "Pacote Escolha Campus 2",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055010,
+        "name": "Pacote Especialista Escolha 1",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055011,
+        "name": "Pacote Especialista Escolha 2",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055012,
+        "name": "Pacote Royale de Arma 1",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055013,
+        "name": "Pacote Royale de Arma 2",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055014,
+        "name": "Pacote Royale de Arma 3",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055015,
+        "name": "Pacote Escolha de Fuzil de Assalto",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055016,
+        "name": "Pacote Escolha de Metralhadora",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055017,
+        "name": "Pacote Escolha de Espingarda",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055018,
+        "name": "Pacote Escolha de Arma de Longo Alcance",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055019,
+        "name": "Pacote Escolha de Pistola",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055020,
+        "name": "Pacote Escolha de Arma 6",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055021,
+        "name": "Pacote Escolha de Fuzil de Assalto",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055022,
+        "name": "Pacote Escolha de Metralhadora",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055023,
+        "name": "Pacote Escolha de Espingarda",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055024,
+        "name": "Pacote Escolha de Arma de Longo Alcance",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055025,
+        "name": "Pacote Escolha de Pistola",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 170055026,
+        "name": "Pacote Escolha de Arma 6",
+        "description": "",
+        "itemType": "PACOTE OPCIONAL",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055000,
+        "name": "Ben Tennyson (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055001,
+        "name": "Gwen Tennyson (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055002,
+        "name": "Sortuda (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055003,
+        "name": "Hinata (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055004,
+        "name": "Falcão do Oeste (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055005,
+        "name": "Coruja do Oeste (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055006,
+        "name": "Domínio Escorpiano (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055007,
+        "name": "Beleza Escorpiana (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055008,
+        "name": "Melan Silvio (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055009,
+        "name": "Banan Ana (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055010,
+        "name": "Senhor da Noite (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055011,
+        "name": "Dama da Noite (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055012,
+        "name": "Criatura Macabra (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055013,
+        "name": "Pulso Cósmico (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055014,
+        "name": "Aura Cósmica (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055015,
+        "name": "Xerife Macabro (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055016,
+        "name": "Noiva Macabra (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055017,
+        "name": "Raposa Mascarada (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055018,
+        "name": "Coelha Mascarada (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055019,
+        "name": "Motoqueiro do Magma (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055020,
+        "name": "Princesa do Magma (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055021,
+        "name": "Dino Fogo (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055022,
+        "name": "Dina Chama (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055023,
+        "name": "Gateiro (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055024,
+        "name": "Gateira (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055025,
+        "name": "Aluno Rebelde (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055026,
+        "name": "Aluna Exemplar (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055027,
+        "name": "Sombra da Noite (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055028,
+        "name": "Poder do Sol (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055029,
+        "name": "Poder da Lua (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055030,
+        "name": "Instinto do Leão (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055031,
+        "name": "Instinto da Leoa (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055032,
+        "name": "Contra Squad T39 (Mestre)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055033,
+        "name": "Battle Royale T54 (Mestre)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055034,
+        "name": "Contra Squad T40 (Mestre)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055037,
+        "name": "Red Bull (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 203055038,
+        "name": "MAMA (Torso)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055000,
+        "name": "Ben Tennyson (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055001,
+        "name": "Gwen Tennyson (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055002,
+        "name": "Sortuda (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055003,
+        "name": "Hinata (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055004,
+        "name": "Falcão do Oeste (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055005,
+        "name": "Coruja do Oeste (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055006,
+        "name": "Domínio Escorpiano (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055007,
+        "name": "Beleza Escorpiana (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055008,
+        "name": "Melan Silvio (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055009,
+        "name": "Banan Ana (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055010,
+        "name": "Senhor da Noite (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055011,
+        "name": "Dama da Noite (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055012,
+        "name": "Criatura Macabra (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055013,
+        "name": "Pulso Cósmico (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055014,
+        "name": "Aura Cósmica (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055015,
+        "name": "Xerife Macabro (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055016,
+        "name": "Noiva Macabra (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055017,
+        "name": "Raposa Mascarada (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055018,
+        "name": "Coelha Mascarada (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055019,
+        "name": "Motoqueiro do Magma (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055020,
+        "name": "Princesa do Magma (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055021,
+        "name": "Dino Fogo (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055022,
+        "name": "Dina Chama (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055023,
+        "name": "Gateiro (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055024,
+        "name": "Gateira (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055025,
+        "name": "Aluno Rebelde (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055026,
+        "name": "Aluna Exemplar (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055027,
+        "name": "Sombra da Noite (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055028,
+        "name": "Poder do Sol (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055029,
+        "name": "Poder da Lua (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055030,
+        "name": "Instinto do Leão (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055031,
+        "name": "Instinto da Leoa (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055032,
+        "name": "Red Bull (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 204055033,
+        "name": "MAMA (Pernas)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055000,
+        "name": "Ben Tennyson (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055001,
+        "name": "Gwen Tennyson (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055002,
+        "name": "Sortuda (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055003,
+        "name": "Hinata (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055004,
+        "name": "Falcão do Oeste (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055005,
+        "name": "Coruja do Oeste (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055006,
+        "name": "Domínio Escorpiano (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055007,
+        "name": "Beleza Escorpiana (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055008,
+        "name": "Melan Silvio (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055009,
+        "name": "Banan Ana (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055010,
+        "name": "Senhor da Noite (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055011,
+        "name": "Dama da Noite (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055012,
+        "name": "Criatura Macabra (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055013,
+        "name": "Pulso Cósmico (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055014,
+        "name": "Aura Cósmica (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055015,
+        "name": "Xerife Macabro (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055016,
+        "name": "Noiva Macabra (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055017,
+        "name": "Raposa Mascarada (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055018,
+        "name": "Coelha Mascarada (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055019,
+        "name": "Motoqueiro do Magma (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055021,
+        "name": "Dino Fogo (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055022,
+        "name": "Dina Chama (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055023,
+        "name": "Gateiro (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055024,
+        "name": "Gateira (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055025,
+        "name": "Aluno Rebelde (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055026,
+        "name": "Aluna Exemplar (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055027,
+        "name": "Sombra da Noite (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055028,
+        "name": "Poder do Sol (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055029,
+        "name": "Poder da Lua (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055030,
+        "name": "Instinto do Leão (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055031,
+        "name": "Instinto da Leoa (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055032,
+        "name": "Pantufa de Gatinho",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055033,
+        "name": "Melan Sapato",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055034,
+        "name": "Red Bull (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 205055035,
+        "name": "MAMA (Calçado)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055000,
+        "name": "Sortuda (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055001,
+        "name": "Vilgax (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055002,
+        "name": "Matéria Cinzenta (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055003,
+        "name": "Hinata (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055004,
+        "name": "Kakashi na ANBU (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055005,
+        "name": "Falcão do Oeste (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055006,
+        "name": "Coruja do Oeste (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055007,
+        "name": "Domínio Escorpiano (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055008,
+        "name": "Domínio Escorpiano (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055009,
+        "name": "Beleza Escorpiana (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055010,
+        "name": "Beleza Escorpiana (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055011,
+        "name": "Melan Silvio (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055012,
+        "name": "Banan Ana (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055013,
+        "name": "Senhor da Noite (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055014,
+        "name": "Senhor da Noite (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055017,
+        "name": "Pulso Cósmico (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055018,
+        "name": "Pulso Cósmico (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055019,
+        "name": "Aura Cósmica (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055020,
+        "name": "Xerife Macabro (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055021,
+        "name": "Noiva Macabra (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055022,
+        "name": "Raposa Mascarada (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055023,
+        "name": "Raposa Mascarada (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055024,
+        "name": "Coelha Mascarada (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055025,
+        "name": "Coelha Mascarada (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055026,
+        "name": "Motoqueiro do Magma (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055027,
+        "name": "Princesa do Magma (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055028,
+        "name": "Dino Fogo (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055029,
+        "name": "Dino Fogo (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055030,
+        "name": "Dina Chama (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055031,
+        "name": "Dina Chama (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055032,
+        "name": "Gateiro (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055033,
+        "name": "Gateiro (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055034,
+        "name": "Gateira (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055035,
+        "name": "Aluno Rebelde (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055036,
+        "name": "Aluno Rebelde (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055037,
+        "name": "Aluna Exemplar (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055038,
+        "name": "Aluna Exemplar (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055039,
+        "name": "Sombra da Noite (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055040,
+        "name": "Sombra da Noite (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055041,
+        "name": "Poder do Sol (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055042,
+        "name": "Poder do Sol (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055043,
+        "name": "Poder da Lua (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055044,
+        "name": "Poder da Lua (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055045,
+        "name": "Instinto do Leão (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055046,
+        "name": "Instinto da Leoa (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055047,
+        "name": "Fóssil do Dino (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055048,
+        "name": "Arena do Trovão (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055049,
+        "name": "Máscara de Coruja",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055050,
+        "name": "Máscara Escorpiana",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055051,
+        "name": "Red Bull (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055052,
+        "name": "Red Bull (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055053,
+        "name": "MAMA (Máscara)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 211055054,
+        "name": "MAMA (Cabeça)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055000,
+        "name": "Marca do Gaara",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055001,
+        "name": "Pulso Cósmico (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055002,
+        "name": "Aura Cósmica (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055003,
+        "name": "Noiva Macabra (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055004,
+        "name": "Gateiro (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055005,
+        "name": "Poder do Sol (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055006,
+        "name": "Instinto da Leoa (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055007,
+        "name": "Estrelas da Escola (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055008,
+        "name": "Sorria! (Pintura Facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 214055009,
+        "name": "Raposa Flamejante (Pintura facial)",
+        "description": "",
+        "itemType": "ROUPA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 246955008,
+        "name": "Verde Pistache",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955011,
+        "name": "Óculos Pixelados Coloridos",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955012,
+        "name": "Óculos roxos",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955013,
+        "name": "Óculos fofos amarelos",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955014,
+        "name": "Óculos de coração rosa",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955015,
+        "name": "Chapéu de elefante verde",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955016,
+        "name": "Chapéu de elefante azul",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955017,
+        "name": "Chapéu de gato vermelho",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955018,
+        "name": "Chapéu de gato azul",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955019,
+        "name": "Chapéu de gato bege",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955020,
+        "name": "Mochila Coelho Assustador",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955021,
+        "name": "Abóbora",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955022,
+        "name": "Milho",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955023,
+        "name": "Baguete",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955024,
+        "name": "Óculos Pixel Monocromático",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955025,
+        "name": "Óculos Carinha Azul",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955026,
+        "name": "Chapéu de Elefante Vermelho",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 246955027,
+        "name": "Chapéu de Gato Preto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN PYRO"
+    },
+    {
+        "itemID": 400055001,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055002,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055003,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055004,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055005,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055006,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055007,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055008,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055009,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055010,
+        "name": "Pacote Ninjutsu",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055011,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055012,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055013,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055014,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055015,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055016,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055017,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055018,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055019,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055020,
+        "name": "Pacote Ninja",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055021,
+        "name": "Pacote Recompensa Red Bull",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055022,
+        "name": "Pacote Recompensa Red Bull",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055023,
+        "name": "Pacote Recompensa Red Bull",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055024,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055025,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055026,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055027,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055028,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055029,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055030,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055031,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055032,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055033,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055034,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055035,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055036,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055037,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055038,
+        "name": "Pacote Token PB T46",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055039,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055040,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055041,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055042,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055043,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055044,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055045,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055046,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055047,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055048,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055049,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055050,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055051,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055052,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055053,
+        "name": "Pacote Token PB T47",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055054,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055055,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055056,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055057,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055058,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055059,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055060,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055061,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055062,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055063,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055064,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055065,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055066,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055067,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055068,
+        "name": "Pacote Token PB T48",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055069,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055070,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055071,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055072,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055073,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055074,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055075,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055076,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055077,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055078,
+        "name": "Pacote Oculto",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055079,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055080,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055081,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055082,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055083,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055084,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055085,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055086,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055087,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055088,
+        "name": "Pacote de Terror",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055089,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055090,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055091,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055092,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055093,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055094,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055095,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055096,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055097,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055098,
+        "name": "Pacote Trovão",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055099,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055100,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055101,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055102,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055103,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055104,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055105,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055106,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055107,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055108,
+        "name": "Pacote Arena",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055109,
+        "name": "Pacote Escolha de Adesivos do NARUTO SHIPPUDEN",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055513,
+        "name": "Pacote Samsung A27",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055514,
+        "name": "Cofre",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055515,
+        "name": "Pacote Dia das Bruxas",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055516,
+        "name": "Pacote Especialista 1111 1",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055517,
+        "name": "Pacote Especialista 1111 2",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055518,
+        "name": "Pacote Especialista Campus 1",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055519,
+        "name": "Pacote Especialista Campus 2",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055522,
+        "name": "Pacote Cereal Lion 03",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055523,
+        "name": "Pacote Cereal Lion 04",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055524,
+        "name": "Pacote VIP 04",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055525,
+        "name": "Pacote VIP 05",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055531,
+        "name": "Pacote Incrível",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055532,
+        "name": "Pacote Dualidade",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055533,
+        "name": "Pacote Booyah! 1",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055534,
+        "name": "Pacote Booyah! 2",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055535,
+        "name": "Pacote Booyah! 3",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055536,
+        "name": "Pacote Booyah! 4",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055537,
+        "name": "Pacote Booyah! 5",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055538,
+        "name": "Pacote Booyah! 6",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055539,
+        "name": "Pacote Booyah! 7",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055540,
+        "name": "Pacote Booyah! 8",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 400055541,
+        "name": "Pacote Token Núcleo Cósmico (AWM)",
+        "description": "",
+        "itemType": "CAIXA",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055002,
+        "name": "Conjunto Ben Tennyson",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055003,
+        "name": "Conjunto Gwen Tennyson",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055004,
+        "name": "Conjunto Sortuda",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055005,
+        "name": "Conjunto Hinata",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055006,
+        "name": "Conjunto Ben Tennyson",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055007,
+        "name": "Conjunto Falcão do Oeste",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055008,
+        "name": "Conjunto Coruja do Oeste",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055009,
+        "name": "Conjunto Domínio Escorpiano",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055010,
+        "name": "Conjunto Beleza Escorpiana",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055011,
+        "name": "Conjunto Melan Silvio",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055012,
+        "name": "Conjunto Banan Ana",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055013,
+        "name": "Conjunto Senhor da Noite",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055014,
+        "name": "Conjunto Dama da Noite",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055015,
+        "name": "Conjunto Criatura Macabra",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055016,
+        "name": "Conjunto Pulso Cósmico",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055017,
+        "name": "Conjunto Aura Cósmica",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055018,
+        "name": "Conjunto Xerife Macabro",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055019,
+        "name": "Conjunto Noiva Macabra",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055020,
+        "name": "Conjunto Raposa Mascarada",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055021,
+        "name": "Conjunto Coelha Mascarada",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055022,
+        "name": "Conjunto Motoqueiro do Magma",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055023,
+        "name": "Conjunto Princesa do Magma",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055024,
+        "name": "Conjunto Dino Fogo",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055025,
+        "name": "Conjunto Dina Chama",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055026,
+        "name": "Conjunto Gateiro",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055027,
+        "name": "Conjunto Gateira",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055028,
+        "name": "Conjunto Aluno Rebelde",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055029,
+        "name": "Conjunto Aluna Exemplar",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055030,
+        "name": "Conjunto Sombra da Noite",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055031,
+        "name": "Conjunto Poder do Sol",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055032,
+        "name": "Conjunto Poder da Lua",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055033,
+        "name": "Conjunto Instinto do Leão",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055034,
+        "name": "Conjunto Instinto da Leoa",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055035,
+        "name": "Conjunto Red Bull",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055036,
+        "name": "Conjunto MAMA",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055037,
+        "name": "Pacote de Voz Naruto",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055038,
+        "name": "Pacote de Voz Sasuke",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055039,
+        "name": "Pacote de Voz Sakura",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055040,
+        "name": "Pacote de Voz Kakashi",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055041,
+        "name": "Pacote de Voz Jiraiya",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055042,
+        "name": "Pacote de Voz Hinata",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055043,
+        "name": "Pacote de voz O Oculto",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055044,
+        "name": "Pacote de voz Arena do Trovão",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055045,
+        "name": "Pacote de Voz Farpa dos Pros",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055046,
+        "name": "Pacote de voz Dia dos Mortos 2026",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055047,
+        "name": "Pacote de Voz Mirzapur 1",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055048,
+        "name": "Pacote de Voz Mirzapur 2",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 710055052,
+        "name": "Conjunto Hinata",
+        "description": "",
+        "itemType": "PACOTE",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055001,
+        "name": "Token Ben 10",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055002,
+        "name": "Token Vila Oculta da Folha",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055003,
+        "name": "Token Especial da Vila da Folha",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055004,
+        "name": "Token Naruto",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055005,
+        "name": "Token Ninjutsu",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055006,
+        "name": "Pergaminho do Fogo",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055007,
+        "name": "Pergaminho da Terra",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055008,
+        "name": "Pergaminho da Água",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055009,
+        "name": "Token Impacto Cósmico",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055010,
+        "name": "Máscara Negra",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055011,
+        "name": "Máscara Azul",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055012,
+        "name": "Máscara Escarlate",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055013,
+        "name": "Raio Roxo",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055014,
+        "name": "Raio Azul",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055015,
+        "name": "Raio Laranja",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055501,
+        "name": "Token Pistola",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055502,
+        "name": "Token Espingarda",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055503,
+        "name": "Token Fuzil de Precisão",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055504,
+        "name": "Token Submetralhadora",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055505,
+        "name": "Token MP5",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055506,
+        "name": "Token Fuzil de Assalto",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055507,
+        "name": "Token Fuzil de Atirador",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055508,
+        "name": "Token Kunai",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055509,
+        "name": "Token Raio",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055510,
+        "name": "Token Abóbora",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055511,
+        "name": "Token da Bruxa",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055512,
+        "name": "Token Surpresa",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055513,
+        "name": "Token Boneco Macabro",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055514,
+        "name": "Token Sorriso Macabro",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055515,
+        "name": "Token Forças Externas",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055516,
+        "name": "Token da Vila Ninja 1",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055517,
+        "name": "Token da Vila Ninja 2",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055518,
+        "name": "Token da Vila Ninja 3",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055519,
+        "name": "Token Caveira",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055520,
+        "name": "Token Aliança (Vermelho)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055521,
+        "name": "Token Aliança (Verde)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055522,
+        "name": "Token Aliança (Azul)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055523,
+        "name": "Token Pulso Cósmico",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055524,
+        "name": "Token Tríade (Vermelho)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055525,
+        "name": "Token Tríade (Verde)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 801055526,
+        "name": "Token Tríade (Azul)",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 901055001,
+        "name": "Banner Ben 10",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055002,
+        "name": "Banner Novo Kenta",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055003,
+        "name": "Banner Pulso Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055004,
+        "name": "Banner Guardiões do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055005,
+        "name": "Banner Poder do Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055006,
+        "name": "Banner Feira Fatal",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055007,
+        "name": "Banner Contra Squad T39 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055008,
+        "name": "Banner Contra Squad T39 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055009,
+        "name": "Banner Battle Royale T54 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055010,
+        "name": "Banner Battle Royale T54 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055011,
+        "name": "Banner Contra Squad T40 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055012,
+        "name": "Banner Contra Squad T40 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 901055013,
+        "name": "Banner Motoqueiro do Magma",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "BANNER"
+    },
+    {
+        "itemID": 902055001,
+        "name": "Avatar Chama",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055002,
+        "name": "Avatar Alien X",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055003,
+        "name": "Avatar Hinata",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055004,
+        "name": "Avatar Novo Kenta",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055005,
+        "name": "Novo Kenta Kawaii",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055006,
+        "name": "Avatar Pulso Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055031,
+        "name": "Avatar Guardiões do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055032,
+        "name": "Avatar Poder do Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055033,
+        "name": "Avatar Feira Fatal",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055034,
+        "name": "Avatar Contra Squad T39 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055035,
+        "name": "Avatar Contra Squad T39 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055036,
+        "name": "Avatar Battle Royale T54 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055037,
+        "name": "Avatar Battle Royale T54 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055038,
+        "name": "Avatar Contra Squad T40 (Mestre)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055039,
+        "name": "Avatar Contra Squad T40 (Elite)",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 902055040,
+        "name": "Avatar Motoqueiro do Magma",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "AVATAR"
+    },
+    {
+        "itemID": 903055001,
+        "name": "Espólio - Carteira do Gama",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055002,
+        "name": "Espólio - Poder do Sol",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055003,
+        "name": "Espólio - Explosão Festiva",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055004,
+        "name": "Espólio - Dança do Leão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055005,
+        "name": "Espólio - Gêmeas Sinistras",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055006,
+        "name": "Espólio - Gato na Caixa",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055007,
+        "name": "Espólio - Tenda da Coruja",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055008,
+        "name": "Espólio - Símbolo Escorpiano",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055009,
+        "name": "Espólio - Arena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055010,
+        "name": "Espólio - Banana Jutsu",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055011,
+        "name": "Espólio - Bananinja",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 903055012,
+        "name": "Espólio - MAMA",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "CAIXA DE LOOT"
+    },
+    {
+        "itemID": 904055001,
+        "name": "Mochila - Ship",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055002,
+        "name": "Mochila - Omnitrix",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055003,
+        "name": "Mochila - Capa da Tsunade",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055004,
+        "name": "Mochila - Shuriken de Vento",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055005,
+        "name": "Mochila - Poder do Sol",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055006,
+        "name": "Mochila - Fantasia de Coelho",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055007,
+        "name": "Mochila - Manto Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055008,
+        "name": "Mochila - Lanterna Macabra",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055009,
+        "name": "Mochila - Churras do Dino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055011,
+        "name": "Mochila - Coruja do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055012,
+        "name": "Mochila - Guitarra Escorpiana",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055013,
+        "name": "Mochila - Guitarra Escorpiana",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 904055014,
+        "name": "Mochila - Pergaminho Melan",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOCHILA"
+    },
+    {
+        "itemID": 905055001,
+        "name": "Paraquedas - O Oculto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PARAQUEDAS"
+    },
+    {
+        "itemID": 905055002,
+        "name": "Paraquedas - Exclusivo T54: Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PARAQUEDAS"
+    },
+    {
+        "itemID": 906055001,
+        "name": "Prancha - Flutuador",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055002,
+        "name": "Prancha - Coelhin Fofin",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055003,
+        "name": "Prancha - Carteira Escolar",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055004,
+        "name": "Prancha - Garra Voraz",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055005,
+        "name": "Prancha - Asas do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055006,
+        "name": "Prancha - Estrela Escorpiana",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 906055007,
+        "name": "Prancha - Melan-kunai",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "PRANCHA"
+    },
+    {
+        "itemID": 907105501,
+        "name": "Mag-7 - Ben 10",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105502,
+        "name": "Machete do Diamante",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105503,
+        "name": "Bastão - Poder do Sol",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105504,
+        "name": "M60 - Fusão de Magma",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105505,
+        "name": "USP-2 - Sopro do Dino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105506,
+        "name": "AC80 - Raposa Mascarada",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105507,
+        "name": "M1014 - Raposa Mascarada",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105508,
+        "name": "Trogon - Disparo Felino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105509,
+        "name": "Mini Uzi - Disparo Felino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105510,
+        "name": "G36 - Disparo do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105511,
+        "name": "M1873 - Ataque do Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105512,
+        "name": "Atiradeira - Melantiro",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105513,
+        "name": "AK47 - Exclusiva T39: Guardiões",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105514,
+        "name": "M82B - Exclusiva T54: Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105515,
+        "name": "P90 - Exclusiva T40: Fruta",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105516,
+        "name": "Foice - Fênix do Magma",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105517,
+        "name": "Machete - Coxão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105518,
+        "name": "Bastão - Raposa Mascarada",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105519,
+        "name": "Katana - Ruptura Cósmica",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105520,
+        "name": "Katana - O Oculto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105521,
+        "name": "Machete - Serra Elétrica",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105522,
+        "name": "Machete - Olhar Felino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105523,
+        "name": "Panela - Arena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105524,
+        "name": "Panela - Nascido das Chamas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105525,
+        "name": "Foice - Ameaça Voraz",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105526,
+        "name": "Adaga - Corte do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105527,
+        "name": "Machete - Ferrão do Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105528,
+        "name": "Foice - Melan Corte",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105529,
+        "name": "Panela - Exclusiva T39: Guardiões",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105530,
+        "name": "Bastão - Exclusivo T54: Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105531,
+        "name": "Adaga - Exclusiva T40: Fruta",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105532,
+        "name": "Punho - Impacto Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105533,
+        "name": "MP5 - Arena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105534,
+        "name": "G36 - Vingança da Noiva",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105535,
+        "name": "TEC-9 - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105536,
+        "name": "TEC-9 - Diana",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105537,
+        "name": "M7 - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105538,
+        "name": "M7 - Rin",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105539,
+        "name": "Skorp - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105540,
+        "name": "Skorp - Órion",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105541,
+        "name": "RPK - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105542,
+        "name": "RPK - Steffie",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105543,
+        "name": "Harpia - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105544,
+        "name": "Harpia - Skyler",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105545,
+        "name": "M200 - Ataque das Mambas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105546,
+        "name": "M200 - Morse",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105547,
+        "name": "Parede de Gel - Fúria do Leão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105548,
+        "name": "Granada - Sr. Palhaço",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105549,
+        "name": "Granada - Peteca da Coruja",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105550,
+        "name": "Granada - Poder da Coruja",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105551,
+        "name": "Granada - Veneno do Escorpião",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105552,
+        "name": "Granada - Melan-boom!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105553,
+        "name": "Parede de Gel - Fogos do Pisante",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105554,
+        "name": "Parede de Gel - Leão Chinês",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105555,
+        "name": "Parede de Gel - Olhar Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105556,
+        "name": "Parede de Gel - Elevador Macabro",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105557,
+        "name": "Parede de Gel - Loja de Máscaras",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105558,
+        "name": "Parede de Gel - Nascido das Chamas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105560,
+        "name": "Parede de Gel - Coruja do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105561,
+        "name": "Parede de Gel - Leque de Melancia",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105562,
+        "name": "Parede de Gel - A Criação",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907105563,
+        "name": "Parede de Gel - MAMA",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195512,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195513,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195514,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195515,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195516,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 907195517,
+        "name": "AWM - Núcleo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE ARMA"
+    },
+    {
+        "itemID": 908055001,
+        "name": "Trailer do Vô Max",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055002,
+        "name": "Moto - Turbo Glu Glu",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055003,
+        "name": "Cavalo - Guardião Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055004,
+        "name": "Jipe - Fuga Macabra",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055005,
+        "name": "Caminhão Monstro - Alta Tensão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055006,
+        "name": "Caminhão Monstro - Loja de Máscaras",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055007,
+        "name": "Cavalo - Montaria do Oeste",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055008,
+        "name": "Jipe - Tração Escorpiana",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055009,
+        "name": "Picape - Melan-móvel",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055010,
+        "name": "Carro anfíbio - Exclusivo T39: Guardiões",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055011,
+        "name": "Tuc Tuc - Exclusivo T40: Fruta",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 908055012,
+        "name": "Jipe - Rei de Mirzapur",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "SKIN DE VEÍCULO"
+    },
+    {
+        "itemID": 909055001,
+        "name": "Poder do Alien X",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055002,
+        "name": "Voa, Peru!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055003,
+        "name": "Dança do Leão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055004,
+        "name": "Me chamaram?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055005,
+        "name": "Nãããããão!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055006,
+        "name": "Vórtice Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055007,
+        "name": "Disparo Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055008,
+        "name": "Olha o Tornado!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055009,
+        "name": "Ataque do Dinozilla!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055010,
+        "name": "Ferrão Silencioso",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055011,
+        "name": "Poder Sinistro",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055012,
+        "name": "Esmaga tudo!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909055013,
+        "name": "Vitrine de Frifinhas",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 909855001,
+        "name": "Execução Cósmica",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE"
+    },
+    {
+        "itemID": 911005501,
+        "name": "Garras do Oculto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "ASA-DELTA"
+    },
+    {
+        "itemID": 912055001,
+        "name": "Regente Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "ANIMAÇÃO DE ENTRADA"
+    },
+    {
+        "itemID": 912055002,
+        "name": "Show de Horrores",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "ANIMAÇÃO DE ENTRADA"
+    },
+    {
+        "itemID": 913055001,
+        "name": "Δrena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MUSICA"
+    },
+    {
+        "itemID": 913055002,
+        "name": "Δrena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MUSICA"
+    },
+    {
+        "itemID": 913055003,
+        "name": "Tema Principal",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MUSICA"
+    },
+    {
+        "itemID": 913055004,
+        "name": "Blue Bird",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MUSICA"
+    },
+    {
+        "itemID": 914055001,
+        "name": "Mudança de Visual do Ben 10",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "EMOTE DE TRANSFORMAÇÃO"
+    },
+    {
+        "itemID": 921055001,
+        "name": "Mas eu não sou digno de ser o Hokage se não consigo salvar um amigo.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055002,
+        "name": "Então vamos morrer juntos, Sasuke.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055003,
+        "name": "E o meu sonho pro futuro é me tornar o maior Hokage!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055004,
+        "name": "Porque você é meu amigo!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055005,
+        "name": "Rasengan!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055006,
+        "name": "Jutsu Clone das Sombras!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055007,
+        "name": "Eu perdi.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055008,
+        "name": "Ninja perdedor.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055009,
+        "name": "Suma com o rugido do trovão!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055010,
+        "name": "Amaterasu!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055011,
+        "name": "Huahahahaha!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055012,
+        "name": "Tchá!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055013,
+        "name": "Parece que eu finalmente alcancei esses dois!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055014,
+        "name": "Desta vez, quero que vocês fiquem atrás de mim e me vejam!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055015,
+        "name": "Oi! Bom dia pra todos! Desculpem o atraso. Eu me perdi no caminho da vida...",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055016,
+        "name": "Quem não dá valor aos próprios amigos não passa de lixo!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055017,
+        "name": "Eu nunca vou deixar que matem meus amigos!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055018,
+        "name": "Pode apostar que eu não vou conseguir.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055019,
+        "name": "Nunca vou desistir! Essa é a verdadeira escolha que devo fazer!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055020,
+        "name": "O sapo do fundo do poço flutua até o grande oceano.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055021,
+        "name": "Porque... eu gosto muito do Naruto!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055022,
+        "name": "Eu estou aqui porque eu quero.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055023,
+        "name": "Eu sempre cumpro a minha palavra... esse é o meu jeito ninja!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055024,
+        "name": "Shhh... escuta! Ouviu alguma coisa?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055025,
+        "name": "Bota sua fantasia! Bora curtir!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055026,
+        "name": "Vamos ver... do que você é capaz.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055027,
+        "name": "Q-que-quem tá aí?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055028,
+        "name": "A escuridão tomou conta da arena!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055029,
+        "name": "Bora enfrentar essa tempestade. O Booyah é nosso!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055030,
+        "name": "Eu SOU o trovão!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055031,
+        "name": "Essa arena é só pros mais fortes.",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055032,
+        "name": "É pra chegar no AUGE!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055033,
+        "name": "Milagre? Não, é só talento!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055034,
+        "name": "Sai daqui, buteco!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055035,
+        "name": "Ah, esse aí vai voltar pro lobby!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055036,
+        "name": "Vai ter que tentar na próxima, viu?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055037,
+        "name": "Seu pestinha!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055038,
+        "name": "Sofra como eu sofri!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055039,
+        "name": "Cadê meu squad?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055040,
+        "name": "Me pegaram!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055041,
+        "name": "Eita, tu tá fazendo mágica!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055042,
+        "name": "É só isso? Ahhh!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055043,
+        "name": "Você tem um papinho bom, hein?",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055044,
+        "name": "Você ainda vai se orgulhar disso!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055045,
+        "name": "Ô, vai estudar! Vai fazer concurso, sei lá!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055046,
+        "name": "A gente começou porque não tinha escolha, mas agora até que tá divertido!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055047,
+        "name": "A gente manda nesse lugar!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055048,
+        "name": "Ok, isso também funciona",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055049,
+        "name": "Isso é arriscado",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055050,
+        "name": "Devagarinho você tá aprendendo!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055051,
+        "name": "Rosas são vermelhas, violetas são azuis. Munna Bhaiya brilha mais do que a luz!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055052,
+        "name": "Aí sim, chefe!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055053,
+        "name": "Esse negócio tá doido! Isso aí bagunça o sistema todinho!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 921055054,
+        "name": "É... a gente não pensou nisso ainda, mas vai pensar!",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 923055001,
+        "name": "Disparo final - Poder do Dino",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "VOZ"
+    },
+    {
+        "itemID": 926005501,
+        "name": "Moldura NARUTO SHIPPUDEN",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOLDURA DA FOTO"
+    },
+    {
+        "itemID": 926005502,
+        "name": "Moldura Arena do Trovão",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOLDURA DA FOTO"
+    },
+    {
+        "itemID": 926005503,
+        "name": "Moldura O Oculto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "MOLDURA DA FOTO"
+    },
+    {
+        "itemID": 929005501,
+        "name": "Adesivo Naruto",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005502,
+        "name": "Adesivo Sakura",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005503,
+        "name": "Adesivo Kakashi",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005504,
+        "name": "Adesivo Sasuke",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005505,
+        "name": "Adesivo Jiraiya",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005506,
+        "name": "Adesivo Rock Lee",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005507,
+        "name": "Adesivo Hinata",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005508,
+        "name": "Adesivo Orochimaru",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005509,
+        "name": "Adesivo Deidara",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005510,
+        "name": "Adesivo Minato",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005511,
+        "name": "Adesivo Itachi",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005512,
+        "name": "Adesivo Tsunade",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005513,
+        "name": "Adesivo Pulso Cósmico",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005514,
+        "name": "Adesivo da Campeã FFWS",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005515,
+        "name": "Adesivo Dama da Noite",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005516,
+        "name": "Adesivo Senhor da Noite",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005517,
+        "name": "Adesivo Criatura Macabra",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 929005518,
+        "name": "Adesivo Sombra da Noite",
+        "description": "",
+        "itemType": "COLEÇÃO",
+        "tag": "OB55",
+        "collectionType": "STICKER"
+    },
+    {
+        "itemID": 820961229,
+        "name": "Ticket Ben 10",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 820981015,
+        "name": "Fragmento de Tentativa",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 820971015,
+        "name": "Ticket Ninja Vermelho",
+        "description": "",
+        "itemType": "TOKEN",
+        "tag": "OB55"
+    },
+    {
+        "itemID": 1310000237,
+        "name": "Traje de Pet: Lupino Feroz",
+        "description": "",
+        "itemType": "PET",
+        "tag": "OB55"
     }
 ]
